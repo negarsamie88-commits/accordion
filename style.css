@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins';
+    background-color: #E3F2FD;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.section_accordion{
+    background-color: #fff;
+    width: 580px;
+    border-radius: 8px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    padding: 0.9rem;
+    
+}
+.row_accordion{
+    padding: 0 15px;
+    border-radius: 5px;
+    margin-bottom: 0.8rem;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.section_accordion .row_accordion:nth-child(1){
+    border: 1px solid #ffd6b3;
+    background-color: #fff7f0;
+}
+.section_accordion .row_accordion:nth-child(2){
+    border: 1px solid #CCEEFF;
+    background-color: #f0faff;
+}
+.section_accordion .row_accordion:nth-child(3){
+    border: 1px solid #ffccd6;
+    background-color: #fff0f3;
+}
+.section_accordion .row_accordion:nth-child(4){
+    border: 1px solid #ccccff;
+    background-color: #f0f0ff;
+}
+.header_accordion{
+    min-height: 3rem;
+    display: flex;
+    justify-content: space-between;
+    line-height: 3rem;
+    position: relative;
+}
+.header_accordion span:first-child{
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+}
+.content_accordion{
+    height: 0;
+    font-size: 12px;
+    transition: all 250ms ease-out;
+    -webkit-transition: all 250ms ease-out;
+    -moz-transition: all 250ms ease-out;
+    -ms-transition: all 250ms ease-out;
+    -o-transition: all 250ms ease-out;
+}
+.header_accordion span:last-child::before, .header_accordion span:last-child::after{
+    content: '';
+    border: 1px solid #333;
+    height: 9px;
+    display: inline-block;
+    
+    
+}
+
+.header_accordion span:last-child::after{  
+    position: absolute;
+    top: 18px;
+    right: 0px;
+    transform: rotate(89deg);
+    -webkit-transform: rotate(89deg);
+    -moz-transform: rotate(89deg);
+    -ms-transform: rotate(89deg);
+    -o-transform: rotate(89deg);
+}
+.section_accordion input:checked + label + p{
+    height: 90px;
+    padding-bottom: 10px;
+}
+.section_accordion input:checked + label span:last-child::before{
+    opacity: 0;
+}
